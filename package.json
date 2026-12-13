@@ -20,5 +20,12 @@
     "prettier": "^3.8.1",
     "serve": "^14.2.6",
     "vitest": "^4.1.0"
+  },
+  "overrides": {
+    "serve-handler": {
+      "minimatch": {
+        "brace-expansion": "^1.1.21"
+      }
+    }
   }
 }
